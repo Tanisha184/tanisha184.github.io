@@ -4,7 +4,7 @@ Personal site and engineering notes for **Noshina Afrin Tanisha**.
 
 **Live site:** [https://tanisha184.github.io](https://tanisha184.github.io)
 
-**Latest post:** [Is React Bad for SEO?](https://tanisha184.github.io/engineering/2026/10/07/is-react-bad-for-seo.html)
+**Latest post:** [Making Website Editing Feel Like a Conversation](https://tanisha184.github.io/engineering/mira/2026/12/20/making-website-editing-feel-like-a-conversation.html)
 
 Built with Jekyll (Minima theme) on GitHub Pages.
 

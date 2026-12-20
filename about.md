@@ -4,9 +4,9 @@ title: About
 permalink: /about/
 ---
 
-I am a **cloud and platform engineer** at Oneiroi Systems. I operate production web platforms: deploy automation, edge hosting, object storage and CDN, secrets, and troubleshooting from logs and alerts.
+I am a **software engineer** at Oneiroi Systems. I build and operate production web platforms with TypeScript, React, Astro, and Cloudflare (Workers, Pages, D1, R2), including LLM-backed product features and GitHub Actions CI/CD.
 
-**Stack I work with:** AWS (Terraform, VPC, IAM, EC2, ECS, Lambda, S3, RDS), Cloudflare (Workers, R2, D1, Pages), GitHub Actions, and LLM integrations in multi-step pipelines.
+**Stack I work with:** TypeScript, React, Astro, Cloudflare (Workers, R2, D1, Pages), GitHub Actions, and LLM pipelines in multi-step product flows (including [Mira Builder](https://oneiroisystems.com/make)).
 
 **Education:** BSc Computer Science, BRAC University (CGPA 3.64)
 
