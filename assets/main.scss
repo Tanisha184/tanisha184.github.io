@@ -229,6 +229,23 @@ a:hover {
   max-width: 720px;
 }
 
+/* Single visible heading on static pages (avoid nav "About" + h1 "About"). */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.bare-page .post-header {
+  display: none;
+}
+
 .page-heading {
   color: var(--text);
 }

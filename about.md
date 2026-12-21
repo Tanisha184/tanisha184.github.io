@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: bare-page
 title: About
 permalink: /about/
 ---
